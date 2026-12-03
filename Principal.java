@@ -22,8 +22,7 @@ public class Principal {
             System.out.println("\n===== MAPA DE RELEVO DE ROLANTE =====");
             System.out.println("1 - Visualizar mapa principal");
             System.out.println("2 - Escolher área");
-            System.out.println("3 - Informações do relevo");
-            System.out.println("4 - Legenda");
+            System.out.println("3 - Legenda");
             System.out.println("5 - Sair");
 
             System.out.printf("Escolha uma opção: ");
@@ -40,10 +39,6 @@ public class Principal {
                     break;
 
                 case 3:
-                    System.out.println("Informações do relevo ainda não disponíveis.");
-                    break;
-
-                case 4:
                     legenda.mostraLegenda();
                     break;
 
