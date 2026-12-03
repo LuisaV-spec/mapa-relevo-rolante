@@ -621,25 +621,25 @@ ________________________                                =_____________>>>>>>>>>>
 
     switch (regiao) {
 
-        case 1: // ALTO ROLANTINHO
-            if (zoom == 125) {
+        case 3: // ALTO ROLANTINHO
+            if (zoom == 100) {
                 mapaAltoRolantinho125();
-            } else if (zoom == 195) {
+            } else if (zoom == 135) {
                 mapaAltoRolantinho195();
-            } else if (zoom == 250) {
+            } else if (zoom == 150) {
                 mapaAltoRolantinho250();
             }
             break;
-        case 2: // BOA ESPERANÇA
-            if (zoom == 125) {
+        case 6: // BOA ESPERANÇA
+            if (zoom == 100) {
                 mapaBoaEsperanca125();
             }
             break;
             
-        case 3: // MASCARADO
+        case 10: // MASCARADO
             if (zoom == 100) {
                 mapaMascarado100();
-            } else if (zoom == 150) {
+            } else if (zoom == 135) {
                 mapaMascarado250();
             }
             break;
